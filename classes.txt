@@ -1,0 +1,3 @@
+early_bleach
+healthy_coral
+unhealthy_coral
